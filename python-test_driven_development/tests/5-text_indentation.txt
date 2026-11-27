@@ -45,3 +45,10 @@ text is None:
     Traceback (most recent call last):
     ...
     TypeError: text must be a string
+
+Missing argument:
+
+    >>> text_indentation()
+    Traceback (most recent call last):
+    ...
+    TypeError: text_indentation() missing 1 required positional argument: 'text'
